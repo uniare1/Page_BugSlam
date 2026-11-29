@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BUG SLAM (개인정보처리방침)</title>
+  <meta name="description" content="Official Privacy Policy for BUG SLAM (com.oneice.bugsswattingbugs) in English and Korean." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --bg-sky: #b3e5fc;
+      --bg-sun: #fff9c4;
+      --bg-mint: #c8e6c9;
+      --surface: #fffdf7;
+      --surface-warm: #fff8e1;
+      --ink: #3e2723;
+      --ink-muted: #5d4037;
+      --accent-orange: #ff7043;
+      --accent-orange-dark: #d84315;
+      --accent-green: #2ecc71;
+      --accent-green-dark: #1b5e20;
+      --accent-gold: #ffb300;
+      --accent-blue: #0288d1;
+      --border-soft: #ffe082;
+      --shadow: 0 10px 28px rgba(62, 39, 35, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: var(--ink);
+      line-height: 1.68;
+      background: linear-gradient(180deg, var(--bg-sky) 0%, var(--bg-sun) 48%, var(--bg-mint) 100%);
+      padding: 28px 16px 56px;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 3px solid var(--accent-gold);
+      border-radius: 24px;
+      padding: 28px 26px 22px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: #e8f5e9;
+      border: 1.5px solid #81c784;
+      color: var(--accent-green-dark);
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 900;
+      color: var(--accent-orange);
+      text-shadow:
+        -1.5px -1.5px 0 var(--ink),
+         1.5px -1.5px 0 var(--ink),
+        -1.5px  1.5px 0 var(--ink),
+         1.5px  1.5px 0 var(--ink),
+         0      3px   0 rgba(62, 39, 35, 0.25);
+      letter-spacing: 1px;
+    }
+
+    .subtitle {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .meta-pill {
+      background: var(--surface-warm);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-weight: 700;
+    }
+
+    .lang-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 2px solid var(--ink);
+      background: var(--surface-warm);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+    }
+
+    .lang-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent-green);
+      border-color: var(--accent-green-dark);
+      color: #ffffff;
+    }
+
+    .policy-card {
+      background: var(--surface);
+      border: 2.5px solid var(--ink);
+      border-radius: 22px;
+      padding: 26px 26px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .policy-card.hidden {
+      display: none;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 2px dashed var(--border-soft);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+
+    .section-header h2 {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: var(--accent-orange-dark);
+    }
+
+    .lang-tag {
+      background: #e1f5fe;
+      color: #01579b;
+      border: 1.5px solid #29b6f6;
+      border-radius: 999px;
+      padding: 3px 12px;
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--ink-muted);
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 20px;
+      color: var(--ink-muted);
+    }
+
+    li + li {
+      margin-top: 6px;
+    }
+
+    .callout {
+      background: var(--surface-warm);
+      border-left: 5px solid var(--accent-gold);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin: 12px 0 16px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 16px;
+      font-size: 0.94rem;
+    }
+
+    th,
+    td {
+      border: 1.5px solid var(--border-soft);
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-warm);
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    code {
+      background: #f5efe0;
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-size: 0.9em;
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--accent-blue);
+      font-weight: 700;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      margin-top: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .hero,
+      .policy-card {
+        padding: 20px 16px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .lang-tabs {
+        display: none;
+      }
+      .policy-card.hidden {
+        display: block;
+      }
+      .hero,
+      .policy-card {
+        box-shadow: none;
+        border-color: #3e2723;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge">GOOGLE PLAY PRIVACY POLICY &bull; DATA SAFETY TRANSPARENCY</div>
+      <h1>BUG SLAM</h1>
+      <p class="subtitle">Privacy Policy / 개인정보처리방침</p>
+      <div class="meta-pills">
+        <span class="meta-pill">Package ID: <code>com.oneice.bugsswattingbugs</code></span>
+        <span class="meta-pill">Effective / Last Updated: 2026-11-29</span>
+        <span class="meta-pill">Data Collected: None (Local Storage Only)</span>
+      </div>
+      <div class="lang-tabs" role="group" aria-label="Language filter">
+        <button type="button" class="lang-btn" data-lang="all" aria-pressed="true">All (EN + KO)</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+        <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
+      </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- ENGLISH SECTION                                                     -->
+    <!-- =================================================================== -->
+    <section id="policy-en" class="policy-card" lang="en" aria-labelledby="heading-en">
+      <div class="section-header">
+        <h2 id="heading-en">Privacy Policy for BUG SLAM</h2>
+        <span class="lang-tag">English (en-US)</span>
+      </div>
+
+      <p>
+        <strong>BUG SLAM</strong> (Android Package ID: <code>com.oneice.bugsswattingbugs</code>, &ldquo;the App&rdquo;)
+        is an offline single-player arcade game. We value your privacy and operate strictly with zero personal data collection.
+      </p>
+
+      <div class="callout">
+        Summary: BUG SLAM does <strong>NOT</strong> collect, store, transmit, sell, or share any personal data,
+        account information, location data, usage analytics, or Advertising IDs on external servers.
+      </div>
+
+      <h3>1. Personal Data Collection &amp; Local Storage</h3>
+      <p>
+        We do not require account sign-in and we do not operate any backend user database.
+        Gameplay state is stored <strong>strictly locally on your device</strong> via Android/iOS
+        <code>SharedPreferences</code> solely to preserve your progress, and is permanently removed when you uninstall the App or clear app storage:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Stored Item</th>
+            <th>Purpose</th>
+            <th>Transmission</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Discovered species IDs, catch counts &amp; first-catch timestamps</td>
+            <td>100-bug encyclopedia &amp; Trophy Shelf progress</td>
+            <td>On-device only (Never uploaded)</td>
+          </tr>
+          <tr>
+            <td>Highest reached level (<code>LV. 1–30</code>)</td>
+            <td>Collector Showcase / Brag Card display</td>
+            <td>On-device only (Never uploaded)</td>
+          </tr>
+          <tr>
+            <td>Language &amp; audio mute preferences</td>
+            <td>User interface &amp; sound settings</td>
+            <td>On-device only (Never uploaded)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>2. On-Device Sensor Access &amp; Permissions</h3>
+      <p>
+        BUG SLAM uses device hardware sensors solely for real-time physical gameplay interactions. Sensor readings are processed locally in memory and are <strong>never recorded, logged to external servers, or shared</strong>:
+      </p>
+      <ul>
+        <li><strong>Gyroscope &amp; Accelerometer (<code>HIGH_SAMPLING_RATE_SENSORS</code>)</strong>: Used to pan across the 9x habitat map by tilting your device, detect device shake reactions, and detect Palm Slam impact motion.</li>
+        <li><strong>Foldable Hinge &amp; Proximity Sensors</strong>: Used to support Foldable Folder Slam gestures, cover/main display adaptation, and palm-over-screen detection.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>)</strong>: Provides tactile haptic feedback when hitting bugs or triggering slams.</li>
+        <li><strong>Network Permission (<code>INTERNET</code>)</strong>: Standard framework manifest entry; the App runs completely offline without communicating with external servers.</li>
+      </ul>
+
+      <h3>3. Third-Party SDKs, Ads &amp; In-App Purchases</h3>
+      <p>
+        BUG SLAM does <strong>not</strong> contain third-party advertising networks, Advertising ID tracking, behavioral analytics SDKs, social logins, user-to-user chat, or in-app purchases.
+      </p>
+
+      <h3>4. Children&rsquo;s Privacy</h3>
+      <p>
+        Because BUG SLAM collects zero personal data from any user of any age, we do not knowingly collect, process, or retain personal information from children under 13 or any other age group.
+      </p>
+
+      <h3>5. Changes to This Privacy Policy</h3>
+      <p>
+        If we introduce features in the future that handle data differently, we will update this Privacy Policy page and revise the &ldquo;Last Updated&rdquo; date above before releasing the update on Google Play.
+      </p>
+
+      <h3>6. Contact Us</h3>
+      <p>
+        If you have any questions or requests regarding this Privacy Policy, please contact the developer at:
+        <br />
+        Email:
+        <!-- TODO: Replace with your real developer contact email below (and in CONTACT_EMAIL inside the script if used) -->
+        <a class="contact-email-link" href="mailto:support@example.com">support@example.com</a>
+      </p>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- KOREAN SECTION                                                      -->
+    <!-- =================================================================== -->
+    <section id="policy-ko" class="policy-card" lang="ko" aria-labelledby="heading-ko">
+      <div class="section-header">
+        <h2 id="heading-ko">BUG SLAM 개인정보처리방침</h2>
+        <span class="lang-tag">한국어 (ko-KR)</span>
+      </div>
+
+      <p>
+        <strong>BUG SLAM</strong>(패키지명: <code>com.oneice.bugsswattingbugs</code>, 이하 &ldquo;본 앱&rdquo;)은 별도의 로그인이나 서버 연동 없이 동작하는 오프라인 싱글 플레이 아케이드 게임입니다. 본 앱은 이용자의 개인정보를 소중히 여기며 관련 법령 및 Google Play 정책을 준수합니다.
+      </p>
+
+      <div class="callout">
+        핵심 요약: 본 앱은 이용자의 개인정보, 계정 정보, 위치정보, 기기 식별자, 광고 ID 및 행태 분석 데이터를 외부 서버로 수집·저장·전송·공유하지 않습니다.
+      </div>
+
+      <h3>1. 수집하는 개인정보 항목 및 로컬 저장 데이터</h3>
+      <p>
+        본 앱은 회원가입이나 외부 데이터베이스 서버를 운영하지 않으며, <strong>어떠한 개인정보도 수집하지 않습니다.</strong>
+        다만 게임 진행 상태 유지를 위해 아래 항목이 이용자 기기 내부 저장소(<code>SharedPreferences</code>)에만 저장되며, 앱 삭제 또는 앱 데이터 삭제 시 즉시 파기됩니다.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>기기 내 저장 항목</th>
+            <th>이용 목적</th>
+            <th>외부 전송 여부</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>발견한 벌레 도감 ID, 누적 포획 수, 최초 채집 시각</td>
+            <td>100종 벌레 도감 및 트로피 진열대 기록 유지</td>
+            <td>전송 없음 (기기 내부 전용)</td>
+          </tr>
+          <tr>
+            <td>최고 도달 레벨 (<code>LV. 1~30</code>)</td>
+            <td>전설 채집가 자랑 카드 표시</td>
+            <td>전송 없음 (기기 내부 전용)</td>
+          </tr>
+          <tr>
+            <td>선택 언어 및 사운드 음소거 여부</td>
+            <td>게임 환경 설정 유지</td>
+            <td>전송 없음 (기기 내부 전용)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>2. 기기 센서 및 권한 이용 목적</h3>
+      <p>
+        본 앱은 물리적 조작감과 센서 기반 게임플레이 구현을 위해 아래 권한을 실시간 기기 내 연산 목적으로만 사용하며, 센서 데이터를 기록·보관하거나 외부로 전송하지 않습니다.
+      </p>
+      <ul>
+        <li><strong>자이로스코프 및 가속도계 (<code>HIGH_SAMPLING_RATE_SENSORS</code>)</strong>: 기기 기울임을 통한 9배 확장 맵 탐색, 기기 흔들기 반응, 손바닥 치기(Palm Slam) 충격 판정.</li>
+        <li><strong>폴더블 힌지 및 근접 센서</strong>: 폴더블 기기 개폐(Folder Slam), 외·내부 화면 비율 적응 및 손바닥 근접 감지.</li>
+        <li><strong>진동 (<code>VIBRATE</code>)</strong>: 벌레 타격 및 슬램 발동 시 촉각 햅틱 피드백 제공.</li>
+        <li><strong>네트워크 권한 (<code>INTERNET</code>)</strong>: Flutter 기본 매니페스트 권한으로 포함되며, 실제 본 앱은 외부 서버 통신 없이 100% 오프라인으로 동작합니다.</li>
+      </ul>
+
+      <h3>3. 제3자 제공 · 광고 SDK · 유료 결제</h3>
+      <p>
+        본 앱은 제3자 광고 네트워크(AdMob 등), 광고 ID 추적, 사용자 행동 분석(Analytics) SDK, 소셜 로그인, 이용자 간 채팅 및 인앱 유료 결제를 포함하지 않으며 제3자에게 정보를 제공하지 않습니다.
+      </p>
+
+      <h3>4. 아동의 개인정보 보호</h3>
+      <p>
+        본 앱은 연령과 무관하게 모든 이용자의 개인정보를 일절 수집·저장하지 않으므로 만 14세(또는 만 13세) 미만 아동의 개인정보 역시 수집하거나 보유하지 않습니다.
+      </p>
+
+      <h3>5. 개인정보처리방침 변경</h3>
+      <p>
+        법령 변경이나 신규 기능 추가에 따라 본 방침을 수정해야 할 경우, Google Play 업데이트 배포 전 본 페이지를 통해 변경 사항과 최종 수정일을 사전에 안내합니다.
+      </p>
+
+      <h3>6. 개인정보 보호 문의처</h3>
+      <p>
+        본 개인정보처리방침에 관한 문의 사항은 아래 개발자 이메일로 연락해 주시기 바랍니다.
+        <br />
+        이메일:
+        <a class="contact-email-link" href="mailto:support@example.com">support@example.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 BUG SLAM (<code>com.oneice.bugsswattingbugs</code>). Hosted via GitHub Pages &bull; No Cookies &bull; No Trackers.
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      // TODO: Set your real support email below to automatically update all contact links across English and Korean sections.
+      var CONTACT_EMAIL = "REPLACE_WITH_YOUR_EMAIL";
+      if (CONTACT_EMAIL && CONTACT_EMAIL !== "REPLACE_WITH_YOUR_EMAIL") {
+        var emailLinks = document.querySelectorAll(".contact-email-link");
+        for (var i = 0; i < emailLinks.length; i++) {
+          emailLinks[i].textContent = CONTACT_EMAIL;
+          emailLinks[i].setAttribute("href", "mailto:" + CONTACT_EMAIL);
+        }
+      }
+
+      var buttons = document.querySelectorAll(".lang-btn");
+      var secEn = document.getElementById("policy-en");
+      var secKo = document.getElementById("policy-ko");
+
+      function applyLang(mode) {
+        if (mode === "en") {
+          secEn.classList.remove("hidden");
+          secKo.classList.add("hidden");
+        } else if (mode === "ko") {
+          secEn.classList.add("hidden");
+          secKo.classList.remove("hidden");
+        } else {
+          mode = "all";
+          secEn.classList.remove("hidden");
+          secKo.classList.remove("hidden");
+        }
+        for (var j = 0; j < buttons.length; j++) {
+          var isActive = buttons[j].getAttribute("data-lang") === mode;
+          buttons[j].setAttribute("aria-pressed", isActive ? "true" : "false");
+        }
+      }
+
+      for (var k = 0; k < buttons.length; k++) {
+        buttons[k].addEventListener("click", function () {
+          applyLang(this.getAttribute("data-lang"));
+        });
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var qLang = params.get("lang");
+      if (qLang === "en" || qLang === "ko" || qLang === "all") {
+        applyLang(qLang);
+      }
+    })();
+  </script>
+</body>
+</html>
